@@ -1,0 +1,13 @@
+{
+  "name": "numbat",
+  "displayName": "Numbat",
+  "version": "0.3.0",
+  "description": "Work in your Numbat workspace from Claude: the AI agent's settings, knowledge, procedures and actions, conversations, tickets and analytics, with screens for the helpdesk and analytics and skills for triage, replies, reports and testing the AI.",
+  "author": { "name": "Numbat", "url": "https://asknumbat.com" },
+  "homepage": "https://asknumbat.com",
+  "license": "MIT",
+  "keywords": ["numbat", "customer support", "helpdesk", "live chat", "ai agent", "tickets", "mcp"],
+  "icon": "./assets/logo.svg",
+  "privacyPolicyUrl": "https://asknumbat.com/legal/privacy/",
+  "termsOfServiceUrl": "https://asknumbat.com/legal/terms/"
+}

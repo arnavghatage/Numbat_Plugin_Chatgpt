@@ -1,0 +1,12 @@
+{
+  "name": "numbat",
+  "description": "Numbat's official plugins for Claude.",
+  "owner": { "name": "Numbat", "url": "https://asknumbat.com" },
+  "plugins": [
+    {
+      "name": "numbat",
+      "source": "./plugins/numbat",
+      "description": "Work in your Numbat workspace: the AI agent's settings, knowledge, procedures and actions, conversations, tickets and analytics."
+    }
+  ]
+}

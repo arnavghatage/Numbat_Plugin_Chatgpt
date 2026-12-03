@@ -1,0 +1,38 @@
+{
+  "name": "numbat",
+  "version": "0.3.0",
+  "description": "Work in your Numbat workspace from Codex: the AI agent's settings, knowledge, procedures and actions, conversations, tickets and analytics.",
+  "author": { "name": "Numbat", "url": "https://asknumbat.com" },
+  "homepage": "https://asknumbat.com",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Numbat",
+    "shortDescription": "Support inbox and AI agent",
+    "longDescription": "Numbat is customer support with an AI agent: a chat widget that answers customers from your knowledge, a team inbox and tickets. This plugin connects Codex to your Numbat workspace. Read and search conversations and tickets; take chats over from the AI or hand them back; update tickets, add notes and reply to customers; add and update the knowledge the AI answers from; change the AI agent's instructions, procedures and actions; ask the AI a test question; and see analytics by channel. Skills walk through triaging the queue, drafting replies, reviewing handovers, filling knowledge gaps, support reports, testing the AI and building procedures. You sign in with your own Numbat account and pick the account and what Codex may do in each area (view, change, delete); it can never do more than your role allows. Deleting is off unless a workspace owner turns it on, every change shows in the workspace's activity log, and you can disconnect it from Settings › MCP server. For support teams and the people who set up their AI agent. It doesn't send messages on its own, and replies to customers are made only when you ask.",
+    "developerName": "Numbat",
+    "category": "Productivity",
+    "capabilities": [
+      "Search and read conversations and tickets",
+      "Update tickets, add notes and reply to customers",
+      "Take chats over from the AI or hand them back",
+      "Add and update the AI agent's knowledge",
+      "Change the AI agent's instructions, procedures and actions",
+      "Ask the AI agent a test question",
+      "Report on support and AI performance by channel"
+    ],
+    "defaultPrompt": [
+      "What needs my attention in the ticket queue?",
+      "Why did the AI hand chats over to the team this month?",
+      "Write this week's support report."
+    ],
+    "brandColor": "#1F5FE0",
+    "websiteURL": "https://asknumbat.com",
+    "supportURL": "https://asknumbat.com",
+    "privacyPolicyURL": "https://asknumbat.com/legal/privacy/",
+    "termsOfServiceURL": "https://asknumbat.com/legal/terms/",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

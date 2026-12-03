@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "numbat": {
+      "type": "http",
+      "url": "https://mcp.asknumbat.com/mcp"
+    }
+  }
+}
