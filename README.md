@@ -1,5 +1,7 @@
 # Numbat plugins for Claude and Codex
 
+[![mcptry](https://mcptry.com/badge/com.asknumbat/numbat)](https://mcptry.com/servers/com.asknumbat/numbat)
+
 The official Numbat plugin: it connects Claude (Claude Code, the Claude apps, Cowork) and Codex to
 your Numbat workspace through the Numbat MCP server, `https://mcp.asknumbat.com/mcp`, and adds
 skills on using its tools well. You sign in with your own Numbat account (OAuth); there's no API key.
